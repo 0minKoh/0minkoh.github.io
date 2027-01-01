@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - ax-educator/index.qmd
+  resources:
+    - index.html
+  post-render:
+    - scripts/export-pdf.sh
+
+website:
+  site-url: https://0minkoh.github.io/
+  search: false
+  page-navigation: false
+
+lang: ko-KR
+
+format:
+  html:
+    css: styles.css
+    toc: false
+    anchor-sections: false

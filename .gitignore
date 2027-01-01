@@ -1,0 +1,5 @@
+/.quarto/
+/_site/
+/context/
+/.DS_Store
+**/*.quarto_ipynb
