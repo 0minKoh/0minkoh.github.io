@@ -57,8 +57,6 @@
 
 <p class="entry-role">웹·앱 개발·운영 및 인공지능 기반 업무 자동화</p>
 
-<p class="company-description">화상 교육 플랫폼 ‘수파자’와 소방관 복지 플랫폼 ‘소방 히어로 멤버십’을 개발·운영하는 기업입니다.</p>
-
 <!-- SOURCE:context/experience.md,최신 resume.md. 종료 월은 수파자 경력증명서 기준. -->
 
 ## 교육·출판
